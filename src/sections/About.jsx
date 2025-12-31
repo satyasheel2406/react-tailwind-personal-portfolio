@@ -48,31 +48,31 @@ export const About = () => {
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
-              <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
-              </p>
-              <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
-              </p>
-              <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
-              </p>
+           <p>
+    I'm a Computer Science undergraduate at RGIPT with a strong interest in web
+    development and modern technologies. My journey into tech began with a
+    curiosity about how websites and applications work, which gradually grew
+    into a passion for building clean, functional, and user-friendly digital
+    experiences.
+  </p>
+  <p>
+    I enjoy working with technologies like React, Next.js, and JavaScript, and
+    I’m continuously improving my skills in Data Structures and Algorithms to
+    build efficient and scalable solutions. I believe in writing code that is
+    not only functional but also well-structured and maintainable.
+  </p>
+  <p>
+    Beyond coding, I actively explore new tools and frameworks, work on personal
+    and collaborative projects, and strive to grow as a problem solver and
+    software engineer.
+  </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "My mission is to create digital experiences that are not just
-                functional, but truly delightful — products that users love to
-                use and developers love to maintain."
+                "My goal is to keep learning, keep building, and create digital solutions
+    that are efficient, impactful, and meaningful."
+
               </p>
             </div>
           </div>

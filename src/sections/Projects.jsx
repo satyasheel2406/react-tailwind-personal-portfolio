@@ -2,13 +2,13 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Carbon Footprint Tracker",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "A web app to help users calculate and reduce their carbon footprint based on daily activities.",
     image: "/projects/project1.png",
     tags: ["React", "Typescript", "NodeJS"],
-    link: "#",
-    github: "#",
+    link: "https://teaminventracarbontracker.vercel.app/",
+    github: "https://github.com/satyasheel2406/carbon-tracker",
   },
   {
     title: "E-Commerce Platform",
@@ -20,23 +20,15 @@ const projects = [
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "AI Assistant for Mosdac Website",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "A conversational bot that retrieves information from the MOSDAC portal using NLP and Knowledge Graphs",
     image: "/projects/project3.png",
     tags: ["React", "OpenAI", "Python", "FastAPI"],
-    link: "#",
-    github: "#",
+    link: "https://mosdac-help-frontend.vercel.app/",
+    github: "https://github.com/satyasheel2406/mosdac-help-backend",
   },
-  {
-    title: "Project Management Tool",
-    description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
-  },
+ 
 ];
 
 export const Projects = () => {
